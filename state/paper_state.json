@@ -13,7 +13,7 @@
       "target_price": 0.16329600000000002,
       "trade_id": "f99b50fe",
       "opened_at": "2026-11-27T15:00:59+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "XRP/USD": {
@@ -25,7 +25,7 @@
       "target_price": 1.0125972,
       "trade_id": "af823fa4",
       "opened_at": "2026-11-27T15:15:33+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -37,7 +37,7 @@
       "target_price": 0.08202600000000002,
       "trade_id": "f4ed2d6e",
       "opened_at": "2026-11-28T10:30:38+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "SHIB/USD": {
@@ -49,7 +49,7 @@
       "target_price": 3.94632e-06,
       "trade_id": "3fc2df79",
       "opened_at": "2026-12-01T22:30:43+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "WIF/USD": {
@@ -61,7 +61,7 @@
       "target_price": 0.147852,
       "trade_id": "c03448bc",
       "opened_at": "2026-12-01T23:15:44+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "SKY/USD": {
@@ -73,7 +73,7 @@
       "target_price": 0.0542052,
       "trade_id": "0b62cc25",
       "opened_at": "2026-12-02T10:01:04+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "TRUMP/USD": {
@@ -85,7 +85,7 @@
       "target_price": 0.8490960000000001,
       "trade_id": "eccad7b0",
       "opened_at": "2026-12-02T11:00:44+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "BONK/USD": {
@@ -97,7 +97,7 @@
       "target_price": 2.28204e-06,
       "trade_id": "faaf216d",
       "opened_at": "2026-12-02T23:30:40+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "DOGE/USD": {
@@ -109,7 +109,7 @@
       "target_price": 0.06252832800000001,
       "trade_id": "2b440f8c",
       "opened_at": "2026-12-02T23:30:40+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "BAT/USD": {
@@ -121,7 +121,7 @@
       "target_price": 0.0764424,
       "trade_id": "0314ef08",
       "opened_at": "2026-12-02T23:45:40+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "ARB/USD": {
@@ -133,7 +133,7 @@
       "target_price": 0.12452400000000001,
       "trade_id": "72b6e5ad",
       "opened_at": "2026-12-03T05:45:38+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "BCH/USD": {
@@ -145,7 +145,7 @@
       "target_price": 223.2684,
       "trade_id": "68994f10",
       "opened_at": "2026-12-03T06:01:05+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "HYPE/USD": {
@@ -157,7 +157,7 @@
       "target_price": 66.15,
       "trade_id": "27f7a587",
       "opened_at": "2026-12-03T06:15:38+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "XTZ/USD": {
@@ -169,7 +169,7 @@
       "target_price": 0.2393712,
       "trade_id": "05d2b65c",
       "opened_at": "2026-12-03T06:30:43+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "AAVE/USD": {
@@ -181,7 +181,7 @@
       "target_price": 94.77000000000001,
       "trade_id": "e0b33b92",
       "opened_at": "2026-12-03T10:00:54+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "AVAX/USD": {
@@ -193,7 +193,7 @@
       "target_price": 6.48432,
       "trade_id": "4e29cb8d",
       "opened_at": "2026-12-03T10:00:54+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "CRV/USD": {
@@ -205,7 +205,7 @@
       "target_price": 0.173448,
       "trade_id": "140bf188",
       "opened_at": "2026-12-03T10:00:54+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "FIL/USD": {
@@ -217,7 +217,7 @@
       "target_price": 0.512352,
       "trade_id": "cb03dd7d",
       "opened_at": "2026-12-03T10:00:54+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "GRT/USD": {
@@ -229,7 +229,7 @@
       "target_price": 0.0159948,
       "trade_id": "cfc43938",
       "opened_at": "2026-12-03T10:00:54+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "PEPE/USD": {
@@ -241,7 +241,7 @@
       "target_price": 3.4354800000000003e-06,
       "trade_id": "4f57a5bd",
       "opened_at": "2026-12-03T10:00:54+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "ADA/USD": {
@@ -253,7 +253,7 @@
       "target_price": 0.14371992,
       "trade_id": "1a45942a",
       "opened_at": "2026-12-03T12:30:48+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "DOT/USD": {
@@ -265,7 +265,7 @@
       "target_price": 0.636336,
       "trade_id": "420f32a9",
       "opened_at": "2026-12-03T12:30:48+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "LDO/USD": {
@@ -277,7 +277,7 @@
       "target_price": 0.22960800000000003,
       "trade_id": "876b52e3",
       "opened_at": "2026-12-03T12:30:48+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "LINK/USD": {
@@ -289,7 +289,7 @@
       "target_price": 8.8497036,
       "trade_id": "ed1f23b1",
       "opened_at": "2026-12-03T12:30:48+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "LTC/USD": {
@@ -301,7 +301,7 @@
       "target_price": 41.4828,
       "trade_id": "3d88c359",
       "opened_at": "2026-12-03T12:30:48+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "ONDO/USD": {
@@ -313,7 +313,7 @@
       "target_price": 0.2701836,
       "trade_id": "7de77629",
       "opened_at": "2026-12-03T12:30:48+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "RENDER/USD": {
@@ -325,7 +325,7 @@
       "target_price": 1.26468,
       "trade_id": "43d17498",
       "opened_at": "2026-12-03T12:30:48+00:00",
-      "checked_through": "2026-12-03T13:00:00+00:00",
+      "checked_through": "2026-12-03T13:15:00+00:00",
       "strategy": "mean_reversion"
     }
   },
