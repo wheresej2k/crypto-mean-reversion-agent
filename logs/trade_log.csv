@@ -179695,3 +179695,48 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,rolling_mean,zsco
 2026-12-03T21:30:39+00:00,LTC/USD,SELL,order_placed,11.357719343920856,11.435549466874075,"[limit @ $40.75] price ($40.7500) has reverted to +0.29 standard deviations vs its 96-bar average ($40.4915) - taking the reversion, exiting position",,,,,,,,
 2026-12-03T21:30:39+00:00,ONDO/USD,SELL,order_placed,1676.092937939468,13.242849236178786,"[limit @ $0.27081] price ($0.2708) has reverted to +0.33 standard deviations vs its 96-bar average ($0.2682) - taking the reversion, exiting position",,,,,,,,
 2026-12-03T21:30:39+00:00,PEPE/USD,SELL,order_placed,135985107.0431275,23.95681103972789,"[limit @ $3.355e-06] price ($0.0000) has reverted to +0.60 standard deviations vs its 96-bar average ($0.0000) - taking the reversion, exiting position",,,,,,,,
+2026-12-03T21:45:36+00:00,AAVE/USD,SELL,executed,4.987008547008547,19.24131774838099,"[limit fill] price ($93.0900) has reverted to +0.48 standard deviations vs its 96-bar average ($91.7104) - taking the reversion, exiting position",,,,,,,93.09,
+2026-12-03T21:45:36+00:00,AAVE/USD,CLOSE,executed,,,,,,,e0b33b92,signal_exit,87.75,93.09,5.24
+2026-12-03T21:45:36+00:00,ADA/USD,SELL,executed,3217.075585873033,18.850828457478805,"[limit fill] price ($0.1422) has reverted to +0.47 standard deviations vs its 96-bar average ($0.1406) - taking the reversion, exiting position",,,,,,,0.142185,
+2026-12-03T21:45:36+00:00,ADA/USD,CLOSE,executed,,,,,,,9d777ea2,signal_exit,0.136335,0.142185,3.46
+2026-12-03T21:45:36+00:00,FIL/USD,SELL,executed,922.4494097807758,8.715806898380107,"[limit fill] price ($0.4993) has reverted to +0.22 standard deviations vs its 96-bar average ($0.4955) - taking the reversion, exiting position",,,,,,,0.4993,
+2026-12-03T21:45:36+00:00,FIL/USD,CLOSE,executed,,,,,,,cb03dd7d,signal_exit,0.4744,0.4993,4.41
+2026-12-03T21:45:36+00:00,LDO/USD,SELL,executed,1983.717774762551,11.149369598709661,"[limit fill] price ($0.2296) has reverted to +0.28 standard deviations vs its 96-bar average ($0.2276) - taking the reversion, exiting position",,,,,,,0.2296,
+2026-12-03T21:45:36+00:00,LDO/USD,CLOSE,executed,,,,,,,d5ef49f8,signal_exit,0.2211,0.2296,3.02
+2026-12-03T21:45:36+00:00,LINK/USD,SELL,executed,51.845074717901795,10.938816408844225,"[limit fill] price ($8.6870) has reverted to +0.27 standard deviations vs its 96-bar average ($8.6312) - taking the reversion, exiting position",,,,,,,8.68697,
+2026-12-03T21:45:36+00:00,LINK/USD,CLOSE,executed,,,,,,,acb48937,signal_exit,8.45982,8.68697,1.87
+2026-12-03T21:45:36+00:00,LTC/USD,SELL,executed,11.357719343920856,11.435549466874075,"[limit fill] price ($40.7500) has reverted to +0.29 standard deviations vs its 96-bar average ($40.4915) - taking the reversion, exiting position",,,,,,,40.75,
+2026-12-03T21:45:36+00:00,LTC/USD,CLOSE,executed,,,,,,,3d88c359,signal_exit,38.41,40.75,5.25
+2026-12-03T21:45:36+00:00,ONDO/USD,SELL,executed,1676.092937939468,13.242849236178786,"[limit fill] price ($0.2708) has reverted to +0.33 standard deviations vs its 96-bar average ($0.2682) - taking the reversion, exiting position",,,,,,,0.27081,
+2026-12-03T21:45:36+00:00,ONDO/USD,CLOSE,executed,,,,,,,b46ef99d,signal_exit,0.26168,0.27081,2.66
+2026-12-03T21:45:36+00:00,PEPE/USD,SELL,executed,135985107.0431275,23.95681103972789,"[limit fill] price ($0.0000) has reverted to +0.60 standard deviations vs its 96-bar average ($0.0000) - taking the reversion, exiting position",,,,,,,3e-06,
+2026-12-03T21:45:36+00:00,PEPE/USD,CLOSE,executed,,,,,,,a87e246b,signal_exit,3e-06,3e-06,3.27
+2026-12-03T21:45:36+00:00,AAVE/USD,HOLD,skipped,,,price is +0.71 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,ADA/USD,HOLD,skipped,,,price is +0.54 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,ARB/USD,HOLD,skipped,,,price is +1.61 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,AVAX/USD,HOLD,skipped,,,price is +0.61 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,BAT/USD,HOLD,skipped,,,price is +0.07 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,BCH/USD,SELL,skipped,,,signal exit below fee-adjusted profit floor ($210.5000 < $212.2083),,,,,,,,
+2026-12-03T21:45:36+00:00,BONK/USD,SELL,skipped,,,signal exit below fee-adjusted profit floor ($0.0000 < $0.0000),,,,,,,,
+2026-12-03T21:45:36+00:00,CRV/USD,HOLD,skipped,,,price is -0.15 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,DOGE/USD,SELL,skipped,,,signal exit below fee-adjusted profit floor ($0.0570 < $0.0594),,,,,,,,
+2026-12-03T21:45:36+00:00,DOT/USD,HOLD,skipped,,,price is +1.12 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,FIL/USD,HOLD,skipped,,,price is +0.20 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,GRT/USD,HOLD,skipped,,,price is +0.65 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,HYPE/USD,HOLD,skipped,,,price is +1.01 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,LDO/USD,HOLD,skipped,,,price is +0.11 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,LINK/USD,HOLD,skipped,,,price is +0.30 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,LTC/USD,HOLD,skipped,,,price is +0.30 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,ONDO/USD,HOLD,skipped,,,price is +0.24 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,PEPE/USD,HOLD,skipped,,,price is +0.39 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,POL/USD,HOLD,skipped,,,price is -1.41 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,RENDER/USD,SELL,skipped,,,signal exit below fee-adjusted profit floor ($1.2480 < $1.2554),,,,,,,,
+2026-12-03T21:45:36+00:00,SHIB/USD,SELL,skipped,,,signal exit below fee-adjusted profit floor ($0.0000 < $0.0000),,,,,,,,
+2026-12-03T21:45:36+00:00,SKY/USD,HOLD,skipped,,,price is -0.09 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,SUSHI/USD,SELL,skipped,,,signal exit below fee-adjusted profit floor ($0.1510 < $0.1552),,,,,,,,
+2026-12-03T21:45:36+00:00,TRUMP/USD,HOLD,skipped,,,price is +0.94 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,UNI/USD,HOLD,skipped,,,price is -0.21 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,WIF/USD,SELL,skipped,,,signal exit below fee-adjusted profit floor ($0.1366 < $0.1405),,,,,,,,
+2026-12-03T21:45:36+00:00,XRP/USD,HOLD,skipped,,,price is -0.76 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,XTZ/USD,HOLD,skipped,,,price is -0.21 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T21:45:36+00:00,YFI/USD,SELL,skipped,,,signal exit below fee-adjusted profit floor ($1549.6000 < $1552.8892),,,,,,,,
