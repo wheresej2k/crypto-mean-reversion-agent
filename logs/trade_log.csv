@@ -178202,3 +178202,40 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,rolling_mean,zsco
 2026-12-03T09:30:40+00:00,XRP/USD,HOLD,skipped,,,price is -2.65 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
 2026-12-03T09:30:40+00:00,XTZ/USD,HOLD,skipped,,,price is -2.39 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
 2026-12-03T09:30:40+00:00,YFI/USD,HOLD,skipped,,,price is -2.49 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,CRV/USD,CLOSE,executed,,,,,,,87c444fa,stop_loss,0.17841,0.160489,-11.12
+2026-12-03T09:45:36+00:00,AAVE/USD,CLOSE,executed,,,,,,,c2c1ec32,stop_loss,96.45,86.761598,-11.12
+2026-12-03T09:45:36+00:00,AVAX/USD,CLOSE,executed,,,,,,,cf84f8c8,stop_loss,6.69,6.01799,-11.12
+2026-12-03T09:45:36+00:00,GRT/USD,CLOSE,executed,,,,,,,be62c252,stop_loss,0.01653,0.01487,-11.12
+2026-12-03T09:45:36+00:00,YFI/USD,CLOSE,executed,,,,,,,abf20095,stop_loss,1645.9,1480.569345,-11.12
+2026-12-03T09:45:36+00:00,FIL/USD,CLOSE,executed,,,,,,,2a50e64a,stop_loss,0.53,0.476762,-11.12
+2026-12-03T09:45:36+00:00,RENDER/USD,CLOSE,executed,,,,,,,1e7b233b,stop_loss,1.335,1.200899,-11.12
+2026-12-03T09:45:36+00:00,PEPE/USD,CLOSE,executed,,,,,,,9ade0295,stop_loss,4e-06,3e-06,-11.12
+2026-12-03T09:45:36+00:00,ADA/USD,HOLD,skipped,,,price is -3.12 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,ARB/USD,HOLD,skipped,,,price is -3.59 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,BAT/USD,HOLD,skipped,,,price is -2.79 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,BCH/USD,HOLD,skipped,,,price is -3.09 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,BONK/USD,HOLD,skipped,,,price is -2.73 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,DOGE/USD,HOLD,skipped,,,price is -3.08 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,DOT/USD,HOLD,skipped,,,price is -4.01 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,HYPE/USD,HOLD,skipped,,,price is -2.22 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,LDO/USD,HOLD,skipped,,,price is -3.41 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,LINK/USD,HOLD,skipped,,,price is -3.72 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,LTC/USD,HOLD,skipped,,,price is -2.68 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,ONDO/USD,HOLD,skipped,,,price is -3.22 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,POL/USD,HOLD,skipped,,,price is -3.73 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,RENDER/USD,BUY,skipped,,,portfolio exposure limit (10.0%) reached,,,,,,,,
+2026-12-03T09:45:36+00:00,SHIB/USD,HOLD,skipped,,,price is -3.24 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,SKY/USD,HOLD,skipped,,,price is -2.97 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,SUSHI/USD,HOLD,skipped,,,price is -3.11 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,TRUMP/USD,HOLD,skipped,,,price is -1.97 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,UNI/USD,HOLD,skipped,,,price is -2.80 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,WIF/USD,HOLD,skipped,,,price is -3.52 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,XRP/USD,HOLD,skipped,,,price is -3.34 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,XTZ/USD,HOLD,skipped,,,price is -5.61 standard deviations from its 96-bar average - no actionable signal,,,,,,,,
+2026-12-03T09:45:36+00:00,YFI/USD,BUY,skipped,,,portfolio exposure limit (10.0%) reached,,,,,,,,
+2026-12-03T09:45:36+00:00,AAVE/USD,BUY,order_placed,437.61,100.0,"[limit @ $87.75] price ($87.7500) is 3.48 standard deviations below its 96-bar average ($95.1918) - likely oversold, buying the dip",95.191771,-3.485,,,,,,
+2026-12-03T09:45:36+00:00,AVAX/USD,BUY,order_placed,437.61,100.0,"[limit @ $6.004] price ($6.0040) is 3.03 standard deviations below its 96-bar average ($6.4000) - likely oversold, buying the dip",6.40001,-3.0339,,,,,,
+2026-12-03T09:45:36+00:00,CRV/USD,BUY,order_placed,437.61,100.0,"[limit @ $0.1606] price ($0.1606) is 3.32 standard deviations below its 96-bar average ($0.1713) - likely oversold, buying the dip",0.171331,-3.3171,,,,,,
+2026-12-03T09:45:36+00:00,FIL/USD,BUY,order_placed,437.61,100.0,"[limit @ $0.4744] price ($0.4744) is 3.12 standard deviations below its 96-bar average ($0.5169) - likely oversold, buying the dip",0.51693,-3.1212,,,,,,
+2026-12-03T09:45:36+00:00,GRT/USD,BUY,order_placed,437.61,100.0,"[limit @ $0.01481] price ($0.0148) is 3.15 standard deviations below its 96-bar average ($0.0159) - likely oversold, buying the dip",0.015926,-3.1496,,,,,,
+2026-12-03T09:45:36+00:00,PEPE/USD,BUY,order_placed,423.84,100.0,"[limit @ $3.181e-06] price ($0.0000) is 3.15 standard deviations below its 96-bar average ($0.0000) - likely oversold, buying the dip",3e-06,-3.1508,,,,,,
