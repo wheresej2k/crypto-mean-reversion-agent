@@ -1,5 +1,5 @@
 {
-  "cash": 81306.91693941344,
+  "cash": 82198.97875720148,
   "starting_cash": 100000.0,
   "day_start_equity": 86472.82768532682,
   "day_start_date": "2026-12-06",
@@ -13,7 +13,7 @@
       "target_price": 83.90520000000001,
       "trade_id": "f853fedc",
       "opened_at": "2026-12-04T23:15:34+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "ADA/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.13184208,
       "trade_id": "b6dd9357",
       "opened_at": "2026-12-04T23:15:34+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "AVAX/USD": {
@@ -37,7 +37,7 @@
       "target_price": 5.83848,
       "trade_id": "2bfdf3a6",
       "opened_at": "2026-12-04T23:15:34+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "BAT/USD": {
@@ -49,7 +49,7 @@
       "target_price": 0.0635796,
       "trade_id": "e9d2a842",
       "opened_at": "2026-12-04T23:15:34+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "DOT/USD": {
@@ -61,7 +61,7 @@
       "target_price": 0.5496120000000001,
       "trade_id": "24e5518a",
       "opened_at": "2026-12-04T23:15:34+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -73,7 +73,7 @@
       "target_price": 0.0652968,
       "trade_id": "023fdc3d",
       "opened_at": "2026-12-04T23:30:41+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "RENDER/USD": {
@@ -85,7 +85,7 @@
       "target_price": 1.0843200000000002,
       "trade_id": "ee91af67",
       "opened_at": "2026-12-04T23:30:41+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "CRV/USD": {
@@ -97,19 +97,7 @@
       "target_price": 0.1376244,
       "trade_id": "723a01da",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
-      "strategy": "mean_reversion"
-    },
-    "LDO/USD": {
-      "qty": 2383.958103638368,
-      "entry_price": 0.1814,
-      "entry_notional": 432.45,
-      "entry_fee": 1.7298000000000002,
-      "stop_price": 0.16326000000000002,
-      "target_price": 0.19591200000000003,
-      "trade_id": "27411f2e",
-      "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "LINK/USD": {
@@ -121,7 +109,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "LTC/USD": {
@@ -133,19 +121,7 @@
       "target_price": 35.942400000000006,
       "trade_id": "49801d34",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
-      "strategy": "mean_reversion"
-    },
-    "BCH/USD": {
-      "qty": 2.802425665101721,
-      "entry_price": 153.36,
-      "entry_notional": 429.78,
-      "entry_fee": 1.71912,
-      "stop_price": 138.02400000000003,
-      "target_price": 165.6288,
-      "trade_id": "ac9b3f65",
-      "opened_at": "2026-12-05T13:15:33+00:00",
-      "checked_through": "2026-12-06T02:30:00+00:00",
+      "checked_through": "2026-12-06T02:45:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -169,22 +145,5 @@
       }
     }
   },
-  "pending_orders": {
-    "BCH/USD": {
-      "side": "sell",
-      "limit": 161.03,
-      "placed_after": "2026-12-06T02:30:00+00:00",
-      "qty": 2.802425665101721,
-      "confidence": 3.038232174595421,
-      "reasoning": "price ($161.0300) has reverted to +0.08 standard deviations vs its 96-bar average ($160.5377) - taking the reversion, exiting position"
-    },
-    "LDO/USD": {
-      "side": "sell",
-      "limit": 0.1864,
-      "placed_after": "2026-12-06T02:30:00+00:00",
-      "qty": 2383.958103638368,
-      "confidence": 43.15558712602541,
-      "reasoning": "price ($0.1864) has reverted to +1.08 standard deviations vs its 96-bar average ($0.1823) - taking the reversion, exiting position"
-    }
-  }
+  "pending_orders": {}
 }
