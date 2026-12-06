@@ -1,5 +1,5 @@
 {
-  "cash": 85758.86885135404,
+  "cash": 86204.60213524826,
   "starting_cash": 100000.0,
   "day_start_equity": 86472.82768532682,
   "day_start_date": "2026-12-06",
@@ -13,19 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T20:15:00+00:00",
-      "strategy": "mean_reversion"
-    },
-    "LTC/USD": {
-      "qty": 12.994290865384615,
-      "entry_price": 33.28,
-      "entry_notional": 432.45,
-      "entry_fee": 1.7298000000000002,
-      "stop_price": 29.952,
-      "target_price": 35.942400000000006,
-      "trade_id": "49801d34",
-      "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T20:15:00+00:00",
+      "checked_through": "2026-12-06T20:30:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -49,14 +37,5 @@
       }
     }
   },
-  "pending_orders": {
-    "LTC/USD": {
-      "side": "sell",
-      "limit": 34.44,
-      "placed_after": "2026-12-06T20:15:00+00:00",
-      "qty": 12.994290865384615,
-      "confidence": 89.81724054780229,
-      "reasoning": "price ($34.4400) has reverted to +2.25 standard deviations vs its 96-bar average ($33.0835) - taking the reversion, exiting position"
-    }
-  }
+  "pending_orders": {}
 }
