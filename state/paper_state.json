@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T18:30:00+00:00",
+      "checked_through": "2026-12-06T18:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "LTC/USD": {
@@ -25,7 +25,7 @@
       "target_price": 35.942400000000006,
       "trade_id": "49801d34",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T18:30:00+00:00",
+      "checked_through": "2026-12-06T18:45:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -49,14 +49,5 @@
       }
     }
   },
-  "pending_orders": {
-    "LTC/USD": {
-      "side": "sell",
-      "limit": 34.17,
-      "placed_after": "2026-12-06T18:30:00+00:00",
-      "qty": 12.994290865384615,
-      "confidence": 84.0114207296856,
-      "reasoning": "price ($34.1700) has reverted to +2.10 standard deviations vs its 96-bar average ($32.9356) - taking the reversion, exiting position"
-    }
-  }
+  "pending_orders": {}
 }
