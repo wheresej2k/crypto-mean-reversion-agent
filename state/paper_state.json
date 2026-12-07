@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-07T05:00:00+00:00",
+      "checked_through": "2026-12-07T05:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "TRUMP/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.786996,
       "trade_id": "a8b5dffa",
       "opened_at": "2026-12-07T01:00:49+00:00",
-      "checked_through": "2026-12-07T05:00:00+00:00",
+      "checked_through": "2026-12-07T05:15:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -49,5 +49,14 @@
       }
     }
   },
-  "pending_orders": {}
+  "pending_orders": {
+    "TRUMP/USD": {
+      "side": "sell",
+      "limit": 0.749,
+      "placed_after": "2026-12-07T05:15:00+00:00",
+      "qty": 594.4558803348428,
+      "confidence": 20.40239430111102,
+      "reasoning": "price ($0.7490) has reverted to +0.51 standard deviations vs its 96-bar average ($0.7425) - taking the reversion, exiting position"
+    }
+  }
 }
