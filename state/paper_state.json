@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-07T10:30:00+00:00",
+      "checked_through": "2026-12-07T10:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "ARB/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.11631600000000002,
       "trade_id": "f0d5fa8b",
       "opened_at": "2026-12-07T10:00:44+00:00",
-      "checked_through": "2026-12-07T10:30:00+00:00",
+      "checked_through": "2026-12-07T10:45:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -49,16 +49,5 @@
       }
     }
   },
-  "pending_orders": {
-    "HYPE/USD": {
-      "side": "buy",
-      "limit": 61.14,
-      "placed_after": "2026-12-07T10:30:00+00:00",
-      "notional": 433.23,
-      "confidence": 86.06044395261901,
-      "reasoning": "price ($61.1400) is 2.15 standard deviations below its 96-bar average ($62.1819) - likely oversold, buying the dip",
-      "rolling_mean": 62.181875,
-      "zscore": -2.1515
-    }
-  }
+  "pending_orders": {}
 }
