@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-07T00:15:00+00:00",
+      "checked_through": "2026-12-07T00:30:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -37,5 +37,16 @@
       }
     }
   },
-  "pending_orders": {}
+  "pending_orders": {
+    "TRUMP/USD": {
+      "side": "buy",
+      "limit": 0.7287,
+      "placed_after": "2026-12-07T00:30:00+00:00",
+      "notional": 433.18,
+      "confidence": 44.852730400621894,
+      "reasoning": "price ($0.7287) is 1.12 standard deviations below its 96-bar average ($0.7431) - likely oversold, buying the dip",
+      "rolling_mean": 0.743068,
+      "zscore": -1.1213
+    }
+  }
 }
