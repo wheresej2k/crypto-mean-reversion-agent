@@ -1,8 +1,8 @@
 {
   "cash": 86204.60213524826,
   "starting_cash": 100000.0,
-  "day_start_equity": 86472.82768532682,
-  "day_start_date": "2026-12-06",
+  "day_start_equity": 86636.23208161014,
+  "day_start_date": "2026-12-07",
   "positions": {
     "LINK/USD": {
       "qty": 57.146594990604406,
@@ -13,12 +13,12 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T23:30:00+00:00",
+      "checked_through": "2026-12-06T23:45:00+00:00",
       "strategy": "mean_reversion"
     }
   },
   "trend": {
-    "last_close_handled": "2026-12-05",
+    "last_close_handled": "2026-12-06",
     "targets": {
       "BTC/USD": {
         "weight": 0.0,
