@@ -1,5 +1,5 @@
 {
-  "cash": 86204.60213524826,
+  "cash": 85769.68941524827,
   "starting_cash": 100000.0,
   "day_start_equity": 86636.23208161014,
   "day_start_date": "2026-12-07",
@@ -13,7 +13,19 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-07T00:30:00+00:00",
+      "checked_through": "2026-12-07T00:45:00+00:00",
+      "strategy": "mean_reversion"
+    },
+    "TRUMP/USD": {
+      "qty": 594.4558803348428,
+      "entry_price": 0.7287,
+      "entry_notional": 433.18,
+      "entry_fee": 1.7327200000000003,
+      "stop_price": 0.65583,
+      "target_price": 0.786996,
+      "trade_id": "a8b5dffa",
+      "opened_at": "2026-12-07T01:00:49+00:00",
+      "checked_through": "2026-12-07T00:45:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -37,16 +49,5 @@
       }
     }
   },
-  "pending_orders": {
-    "TRUMP/USD": {
-      "side": "buy",
-      "limit": 0.7287,
-      "placed_after": "2026-12-07T00:30:00+00:00",
-      "notional": 433.18,
-      "confidence": 44.852730400621894,
-      "reasoning": "price ($0.7287) is 1.12 standard deviations below its 96-bar average ($0.7431) - likely oversold, buying the dip",
-      "rolling_mean": 0.743068,
-      "zscore": -1.1213
-    }
-  }
+  "pending_orders": {}
 }
