@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-06T23:45:00+00:00",
+      "checked_through": "2026-12-07T00:00:00+00:00",
       "strategy": "mean_reversion"
     }
   },
