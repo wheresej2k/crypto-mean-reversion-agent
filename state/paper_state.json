@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-07T01:00:00+00:00",
+      "checked_through": "2026-12-07T01:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "TRUMP/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.786996,
       "trade_id": "a8b5dffa",
       "opened_at": "2026-12-07T01:00:49+00:00",
-      "checked_through": "2026-12-07T01:00:00+00:00",
+      "checked_through": "2026-12-07T01:15:00+00:00",
       "strategy": "mean_reversion"
     }
   },
