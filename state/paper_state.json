@@ -1,5 +1,5 @@
 {
-  "cash": 84038.5420798016,
+  "cash": 83603.7397998016,
   "starting_cash": 100000.0,
   "day_start_equity": 86636.23208161014,
   "day_start_date": "2026-12-07",
@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-07T12:30:00+00:00",
+      "checked_through": "2026-12-07T12:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "ARB/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.11631600000000002,
       "trade_id": "f0d5fa8b",
       "opened_at": "2026-12-07T10:00:44+00:00",
-      "checked_through": "2026-12-07T12:30:00+00:00",
+      "checked_through": "2026-12-07T12:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "HYPE/USD": {
@@ -37,7 +37,7 @@
       "target_price": 65.88000000000001,
       "trade_id": "ac22f94c",
       "opened_at": "2026-12-07T12:15:37+00:00",
-      "checked_through": "2026-12-07T12:30:00+00:00",
+      "checked_through": "2026-12-07T12:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "UNI/USD": {
@@ -49,7 +49,7 @@
       "target_price": 4.271832000000001,
       "trade_id": "75a18b18",
       "opened_at": "2026-12-07T12:15:37+00:00",
-      "checked_through": "2026-12-07T12:30:00+00:00",
+      "checked_through": "2026-12-07T12:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "DOT/USD": {
@@ -61,7 +61,7 @@
       "target_price": 0.555984,
       "trade_id": "dc2e21c6",
       "opened_at": "2026-12-07T12:45:41+00:00",
-      "checked_through": "2026-12-07T12:30:00+00:00",
+      "checked_through": "2026-12-07T12:45:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -73,7 +73,19 @@
       "target_price": 0.0657828,
       "trade_id": "928105e9",
       "opened_at": "2026-12-07T12:45:41+00:00",
-      "checked_through": "2026-12-07T12:30:00+00:00",
+      "checked_through": "2026-12-07T12:45:00+00:00",
+      "strategy": "mean_reversion"
+    },
+    "WIF/USD": {
+      "qty": 3481.2700964630226,
+      "entry_price": 0.1244,
+      "entry_notional": 433.07,
+      "entry_fee": 1.73228,
+      "stop_price": 0.11196,
+      "target_price": 0.134352,
+      "trade_id": "a5f5fbbd",
+      "opened_at": "2026-12-07T13:00:58+00:00",
+      "checked_through": "2026-12-07T12:45:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -98,15 +110,15 @@
     }
   },
   "pending_orders": {
-    "WIF/USD": {
+    "TRUMP/USD": {
       "side": "buy",
-      "limit": 0.1244,
-      "placed_after": "2026-12-07T12:30:00+00:00",
-      "notional": 433.07,
-      "confidence": 56.43340125067822,
-      "reasoning": "price ($0.1244) is 1.41 standard deviations below its 96-bar average ($0.1267) - likely oversold, buying the dip",
-      "rolling_mean": 0.126683,
-      "zscore": -1.4108
+      "limit": 0.7303,
+      "placed_after": "2026-12-07T12:45:00+00:00",
+      "notional": 432.99,
+      "confidence": 52.480493563317964,
+      "reasoning": "price ($0.7303) is 1.31 standard deviations below its 96-bar average ($0.7453) - likely oversold, buying the dip",
+      "rolling_mean": 0.745321,
+      "zscore": -1.312
     }
   }
 }
