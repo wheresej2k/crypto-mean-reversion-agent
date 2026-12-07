@@ -1,5 +1,5 @@
 {
-  "cash": 85778.1527998016,
+  "cash": 84908.26711980159,
   "starting_cash": 100000.0,
   "day_start_equity": 86636.23208161014,
   "day_start_date": "2026-12-07",
@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-07T11:45:00+00:00",
+      "checked_through": "2026-12-07T12:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "ARB/USD": {
@@ -25,7 +25,31 @@
       "target_price": 0.11631600000000002,
       "trade_id": "f0d5fa8b",
       "opened_at": "2026-12-07T10:00:44+00:00",
-      "checked_through": "2026-12-07T11:45:00+00:00",
+      "checked_through": "2026-12-07T12:00:00+00:00",
+      "strategy": "mean_reversion"
+    },
+    "HYPE/USD": {
+      "qty": 7.101803278688524,
+      "entry_price": 61.0,
+      "entry_notional": 433.21,
+      "entry_fee": 1.73284,
+      "stop_price": 54.9,
+      "target_price": 65.88000000000001,
+      "trade_id": "ac22f94c",
+      "opened_at": "2026-12-07T12:15:37+00:00",
+      "checked_through": "2026-12-07T12:00:00+00:00",
+      "strategy": "mean_reversion"
+    },
+    "UNI/USD": {
+      "qty": 109.52368913384234,
+      "entry_price": 3.9554,
+      "entry_notional": 433.21,
+      "entry_fee": 1.73284,
+      "stop_price": 3.55986,
+      "target_price": 4.271832000000001,
+      "trade_id": "75a18b18",
+      "opened_at": "2026-12-07T12:15:37+00:00",
+      "checked_through": "2026-12-07T12:00:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -49,26 +73,5 @@
       }
     }
   },
-  "pending_orders": {
-    "HYPE/USD": {
-      "side": "buy",
-      "limit": 61.0,
-      "placed_after": "2026-12-07T11:45:00+00:00",
-      "notional": 433.21,
-      "confidence": 87.45494176819156,
-      "reasoning": "price ($61.0000) is 2.19 standard deviations below its 96-bar average ($62.1404) - likely oversold, buying the dip",
-      "rolling_mean": 62.140417,
-      "zscore": -2.1864
-    },
-    "UNI/USD": {
-      "side": "buy",
-      "limit": 3.9554,
-      "placed_after": "2026-12-07T11:45:00+00:00",
-      "notional": 433.21,
-      "confidence": 90.98476701405217,
-      "reasoning": "price ($3.9554) is 2.27 standard deviations below its 96-bar average ($4.0364) - likely oversold, buying the dip",
-      "rolling_mean": 4.036419,
-      "zscore": -2.2746
-    }
-  }
+  "pending_orders": {}
 }
