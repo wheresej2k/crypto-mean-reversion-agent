@@ -13,7 +13,7 @@
       "target_price": 8.172770400000001,
       "trade_id": "711efa6c",
       "opened_at": "2026-12-04T23:45:33+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "ARB/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.11631600000000002,
       "trade_id": "f0d5fa8b",
       "opened_at": "2026-12-07T10:00:44+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "HYPE/USD": {
@@ -37,7 +37,7 @@
       "target_price": 65.88000000000001,
       "trade_id": "ac22f94c",
       "opened_at": "2026-12-07T12:15:37+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "UNI/USD": {
@@ -49,7 +49,7 @@
       "target_price": 4.271832000000001,
       "trade_id": "75a18b18",
       "opened_at": "2026-12-07T12:15:37+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -61,7 +61,7 @@
       "target_price": 0.0657828,
       "trade_id": "928105e9",
       "opened_at": "2026-12-07T12:45:41+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "WIF/USD": {
@@ -73,7 +73,7 @@
       "target_price": 0.134352,
       "trade_id": "a5f5fbbd",
       "opened_at": "2026-12-07T13:00:58+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "AAVE/USD": {
@@ -85,7 +85,7 @@
       "target_price": 90.2232,
       "trade_id": "4a1ebcdd",
       "opened_at": "2026-12-07T13:30:43+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "FIL/USD": {
@@ -97,7 +97,7 @@
       "target_price": 0.44020800000000004,
       "trade_id": "e363bf57",
       "opened_at": "2026-12-07T13:30:43+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "ONDO/USD": {
@@ -109,7 +109,7 @@
       "target_price": 0.2467368,
       "trade_id": "cc9cf1b5",
       "opened_at": "2026-12-07T13:45:36+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "AVAX/USD": {
@@ -121,7 +121,7 @@
       "target_price": 6.05988,
       "trade_id": "0c47a2ea",
       "opened_at": "2026-12-07T14:15:35+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "YFI/USD": {
@@ -133,7 +133,7 @@
       "target_price": 1513.5120000000002,
       "trade_id": "994f854e",
       "opened_at": "2026-12-07T15:00:51+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "LDO/USD": {
@@ -145,7 +145,7 @@
       "target_price": 0.213516,
       "trade_id": "cdc0492c",
       "opened_at": "2026-12-07T17:15:42+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "XTZ/USD": {
@@ -157,7 +157,7 @@
       "target_price": 0.21027600000000002,
       "trade_id": "0b374b15",
       "opened_at": "2026-12-07T19:45:43+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "BAT/USD": {
@@ -169,7 +169,7 @@
       "target_price": 0.0659556,
       "trade_id": "346f02be",
       "opened_at": "2026-12-07T21:30:57+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "DOGE/USD": {
@@ -181,7 +181,7 @@
       "target_price": 0.052454412,
       "trade_id": "68f45061",
       "opened_at": "2026-12-08T00:15:35+00:00",
-      "checked_through": "2026-12-08T00:00:00+00:00",
+      "checked_through": "2026-12-08T00:15:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -205,5 +205,16 @@
       }
     }
   },
-  "pending_orders": {}
+  "pending_orders": {
+    "SKY/USD": {
+      "side": "buy",
+      "limit": 0.04474,
+      "placed_after": "2026-12-08T00:15:00+00:00",
+      "notional": 433.02,
+      "confidence": 56.31298532765647,
+      "reasoning": "price ($0.0447) is 1.41 standard deviations below its 96-bar average ($0.0456) - likely oversold, buying the dip",
+      "rolling_mean": 0.045578,
+      "zscore": -1.4078
+    }
+  }
 }
