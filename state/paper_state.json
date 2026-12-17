@@ -1,5 +1,5 @@
 {
-  "cash": 83771.63761936384,
+  "cash": 84217.65776569289,
   "starting_cash": 100000.0,
   "day_start_equity": 86333.89380613813,
   "day_start_date": "2026-12-17",
@@ -13,7 +13,7 @@
       "target_price": 0.0470988,
       "trade_id": "b8d618c1",
       "opened_at": "2026-12-10T01:00:50+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
+      "checked_through": "2026-12-17T15:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "ADA/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.1370574,
       "trade_id": "6edc3751",
       "opened_at": "2026-12-10T20:45:44+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
+      "checked_through": "2026-12-17T15:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "XRP/USD": {
@@ -37,7 +37,7 @@
       "target_price": 0.8545284000000001,
       "trade_id": "efb3d189",
       "opened_at": "2026-12-10T21:00:40+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
+      "checked_through": "2026-12-17T15:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "SHIB/USD": {
@@ -49,7 +49,7 @@
       "target_price": 3.49488e-06,
       "trade_id": "84d06d5e",
       "opened_at": "2026-12-10T22:00:57+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
+      "checked_through": "2026-12-17T15:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -61,19 +61,7 @@
       "target_price": 0.06596640000000001,
       "trade_id": "4c66af46",
       "opened_at": "2026-12-13T22:30:36+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
-      "strategy": "mean_reversion"
-    },
-    "YFI/USD": {
-      "qty": 0.31393983327292496,
-      "entry_price": 1379.5,
-      "entry_notional": 433.08,
-      "entry_fee": 1.73232,
-      "stop_price": 1241.55,
-      "target_price": 1489.8600000000001,
-      "trade_id": "ba1b01fd",
-      "opened_at": "2026-12-14T02:15:45+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
+      "checked_through": "2026-12-17T15:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "BCH/USD": {
@@ -85,19 +73,7 @@
       "target_price": 198.08280000000002,
       "trade_id": "bdd3420c",
       "opened_at": "2026-12-14T17:45:41+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
-      "strategy": "mean_reversion"
-    },
-    "UNI/USD": {
-      "qty": 0.6812788650455461,
-      "entry_price": 3.9191,
-      "entry_notional": 2.67,
-      "entry_fee": 0.01068,
-      "stop_price": 3.52719,
-      "target_price": 4.232628,
-      "trade_id": "53cc0e23",
-      "opened_at": "2026-12-14T18:45:40+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
+      "checked_through": "2026-12-17T15:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "SUSHI/USD": {
@@ -109,7 +85,7 @@
       "target_price": 0.13770000000000002,
       "trade_id": "d420e687",
       "opened_at": "2026-12-14T21:15:35+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
+      "checked_through": "2026-12-17T15:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "XTZ/USD": {
@@ -121,7 +97,7 @@
       "target_price": 0.19344960000000003,
       "trade_id": "68a2c5a5",
       "opened_at": "2026-12-14T21:30:40+00:00",
-      "checked_through": "2026-12-17T14:45:00+00:00",
+      "checked_through": "2026-12-17T15:00:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -145,22 +121,5 @@
       }
     }
   },
-  "pending_orders": {
-    "UNI/USD": {
-      "side": "sell",
-      "limit": 4.0663,
-      "placed_after": "2026-12-17T14:45:00+00:00",
-      "qty": 0.6812788650455461,
-      "confidence": 70.61882728471957,
-      "reasoning": "price ($4.0663) has reverted to +1.77 standard deviations vs its 96-bar average ($3.8803) - taking the reversion, exiting position"
-    },
-    "YFI/USD": {
-      "side": "sell",
-      "limit": 1417.6,
-      "placed_after": "2026-12-17T14:45:00+00:00",
-      "qty": 0.31393983327292496,
-      "confidence": 60.49850477865025,
-      "reasoning": "price ($1417.6000) has reverted to +1.51 standard deviations vs its 96-bar average ($1349.9823) - taking the reversion, exiting position"
-    }
-  }
+  "pending_orders": {}
 }
