@@ -1,5 +1,5 @@
 {
-  "cash": 84366.92243907037,
+  "cash": 84813.10532081276,
   "starting_cash": 100000.0,
   "day_start_equity": 86656.72898848043,
   "day_start_date": "2026-12-18",
@@ -13,7 +13,7 @@
       "target_price": 0.8545284000000001,
       "trade_id": "efb3d189",
       "opened_at": "2026-12-10T21:00:40+00:00",
-      "checked_through": "2026-12-18T21:45:00+00:00",
+      "checked_through": "2026-12-18T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "SHIB/USD": {
@@ -25,7 +25,7 @@
       "target_price": 3.49488e-06,
       "trade_id": "84d06d5e",
       "opened_at": "2026-12-10T22:00:57+00:00",
-      "checked_through": "2026-12-18T21:45:00+00:00",
+      "checked_through": "2026-12-18T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -37,7 +37,7 @@
       "target_price": 0.06596640000000001,
       "trade_id": "4c66af46",
       "opened_at": "2026-12-13T22:30:36+00:00",
-      "checked_through": "2026-12-18T21:45:00+00:00",
+      "checked_through": "2026-12-18T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "BCH/USD": {
@@ -49,7 +49,7 @@
       "target_price": 198.08280000000002,
       "trade_id": "bdd3420c",
       "opened_at": "2026-12-14T17:45:41+00:00",
-      "checked_through": "2026-12-18T21:45:00+00:00",
+      "checked_through": "2026-12-18T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "SUSHI/USD": {
@@ -61,7 +61,7 @@
       "target_price": 0.13770000000000002,
       "trade_id": "d420e687",
       "opened_at": "2026-12-14T21:15:35+00:00",
-      "checked_through": "2026-12-18T21:45:00+00:00",
+      "checked_through": "2026-12-18T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "TRUMP/USD": {
@@ -73,19 +73,7 @@
       "target_price": 0.8466120000000001,
       "trade_id": "d49f70d0",
       "opened_at": "2026-12-17T23:45:42+00:00",
-      "checked_through": "2026-12-18T21:45:00+00:00",
-      "strategy": "mean_reversion"
-    },
-    "PEPE/USD": {
-      "qty": 115785676.1090326,
-      "entry_price": 3.742e-06,
-      "entry_notional": 433.27,
-      "entry_fee": 1.73308,
-      "stop_price": 3.3678e-06,
-      "target_price": 4.0413600000000006e-06,
-      "trade_id": "00d9e14e",
-      "opened_at": "2026-12-18T03:45:40+00:00",
-      "checked_through": "2026-12-18T21:45:00+00:00",
+      "checked_through": "2026-12-18T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "GRT/USD": {
@@ -97,7 +85,7 @@
       "target_price": 0.015152400000000002,
       "trade_id": "6f002211",
       "opened_at": "2026-12-18T10:30:44+00:00",
-      "checked_through": "2026-12-18T21:45:00+00:00",
+      "checked_through": "2026-12-18T22:00:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -121,14 +109,5 @@
       }
     }
   },
-  "pending_orders": {
-    "PEPE/USD": {
-      "side": "sell",
-      "limit": 3.869e-06,
-      "placed_after": "2026-12-18T21:45:00+00:00",
-      "qty": 115785676.1090326,
-      "confidence": 100.0,
-      "reasoning": "price ($0.0000) has reverted to +2.69 standard deviations vs its 96-bar average ($0.0000) - taking the reversion, exiting position"
-    }
-  }
+  "pending_orders": {}
 }
