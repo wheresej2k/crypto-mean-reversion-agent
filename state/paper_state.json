@@ -1,5 +1,5 @@
 {
-  "cash": 84857.11040257428,
+  "cash": 85305.20443930228,
   "starting_cash": 100000.0,
   "day_start_equity": 86827.1014557366,
   "day_start_date": "2026-12-19",
@@ -13,7 +13,7 @@
       "target_price": 0.8545284000000001,
       "trade_id": "efb3d189",
       "opened_at": "2026-12-10T21:00:40+00:00",
-      "checked_through": "2026-12-19T09:45:00+00:00",
+      "checked_through": "2026-12-19T10:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.06596640000000001,
       "trade_id": "4c66af46",
       "opened_at": "2026-12-13T22:30:36+00:00",
-      "checked_through": "2026-12-19T09:45:00+00:00",
+      "checked_through": "2026-12-19T10:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "BCH/USD": {
@@ -37,7 +37,7 @@
       "target_price": 198.08280000000002,
       "trade_id": "bdd3420c",
       "opened_at": "2026-12-14T17:45:41+00:00",
-      "checked_through": "2026-12-19T09:45:00+00:00",
+      "checked_through": "2026-12-19T10:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "SUSHI/USD": {
@@ -49,7 +49,7 @@
       "target_price": 0.13770000000000002,
       "trade_id": "d420e687",
       "opened_at": "2026-12-14T21:15:35+00:00",
-      "checked_through": "2026-12-19T09:45:00+00:00",
+      "checked_through": "2026-12-19T10:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "TRUMP/USD": {
@@ -61,19 +61,7 @@
       "target_price": 0.8466120000000001,
       "trade_id": "d49f70d0",
       "opened_at": "2026-12-17T23:45:42+00:00",
-      "checked_through": "2026-12-19T09:45:00+00:00",
-      "strategy": "mean_reversion"
-    },
-    "SKY/USD": {
-      "qty": 9629.572156949678,
-      "entry_price": 0.04511,
-      "entry_notional": 434.39,
-      "entry_fee": 1.73756,
-      "stop_price": 0.040598999999999996,
-      "target_price": 0.0487188,
-      "trade_id": "0176824e",
-      "opened_at": "2026-12-19T04:45:36+00:00",
-      "checked_through": "2026-12-19T09:45:00+00:00",
+      "checked_through": "2026-12-19T10:00:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -97,14 +85,5 @@
       }
     }
   },
-  "pending_orders": {
-    "SKY/USD": {
-      "side": "sell",
-      "limit": 0.04672,
-      "placed_after": "2026-12-19T09:45:00+00:00",
-      "qty": 9629.572156949678,
-      "confidence": 48.494183220650356,
-      "reasoning": "price ($0.0467) has reverted to +1.21 standard deviations vs its 96-bar average ($0.0459) - taking the reversion, exiting position"
-    }
-  }
+  "pending_orders": {}
 }
