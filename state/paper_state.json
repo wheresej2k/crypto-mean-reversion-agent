@@ -13,7 +13,7 @@
       "target_price": 0.8545284000000001,
       "trade_id": "efb3d189",
       "opened_at": "2026-12-10T21:00:40+00:00",
-      "checked_through": "2026-12-19T17:45:00+00:00",
+      "checked_through": "2026-12-19T18:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.06596640000000001,
       "trade_id": "4c66af46",
       "opened_at": "2026-12-13T22:30:36+00:00",
-      "checked_through": "2026-12-19T17:45:00+00:00",
+      "checked_through": "2026-12-19T18:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "BCH/USD": {
@@ -37,7 +37,7 @@
       "target_price": 198.08280000000002,
       "trade_id": "bdd3420c",
       "opened_at": "2026-12-14T17:45:41+00:00",
-      "checked_through": "2026-12-19T17:45:00+00:00",
+      "checked_through": "2026-12-19T18:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "SUSHI/USD": {
@@ -49,7 +49,7 @@
       "target_price": 0.13770000000000002,
       "trade_id": "d420e687",
       "opened_at": "2026-12-14T21:15:35+00:00",
-      "checked_through": "2026-12-19T17:45:00+00:00",
+      "checked_through": "2026-12-19T18:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "TRUMP/USD": {
@@ -61,7 +61,7 @@
       "target_price": 0.8466120000000001,
       "trade_id": "d49f70d0",
       "opened_at": "2026-12-17T23:45:42+00:00",
-      "checked_through": "2026-12-19T17:45:00+00:00",
+      "checked_through": "2026-12-19T18:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "AAVE/USD": {
@@ -73,7 +73,7 @@
       "target_price": 102.17880000000001,
       "trade_id": "201a4b88",
       "opened_at": "2026-12-19T17:45:52+00:00",
-      "checked_through": "2026-12-19T17:45:00+00:00",
+      "checked_through": "2026-12-19T18:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "ARB/USD": {
@@ -85,7 +85,7 @@
       "target_price": 0.11685600000000002,
       "trade_id": "6c03a1ba",
       "opened_at": "2026-12-19T17:45:52+00:00",
-      "checked_through": "2026-12-19T17:45:00+00:00",
+      "checked_through": "2026-12-19T18:00:00+00:00",
       "strategy": "mean_reversion"
     }
   },
