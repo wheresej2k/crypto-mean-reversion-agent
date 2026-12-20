@@ -1,5 +1,5 @@
 {
-  "cash": 84441.91955553148,
+  "cash": 83569.76483553149,
   "starting_cash": 100000.0,
   "day_start_equity": 86885.60614856667,
   "day_start_date": "2026-12-20",
@@ -13,7 +13,7 @@
       "target_price": 0.8545284000000001,
       "trade_id": "efb3d189",
       "opened_at": "2026-12-10T21:00:40+00:00",
-      "checked_through": "2026-12-20T02:00:00+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "POL/USD": {
@@ -25,7 +25,7 @@
       "target_price": 0.06596640000000001,
       "trade_id": "4c66af46",
       "opened_at": "2026-12-13T22:30:36+00:00",
-      "checked_through": "2026-12-20T02:00:00+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "BCH/USD": {
@@ -37,7 +37,7 @@
       "target_price": 198.08280000000002,
       "trade_id": "bdd3420c",
       "opened_at": "2026-12-14T17:45:41+00:00",
-      "checked_through": "2026-12-20T02:00:00+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "SUSHI/USD": {
@@ -49,7 +49,7 @@
       "target_price": 0.13770000000000002,
       "trade_id": "d420e687",
       "opened_at": "2026-12-14T21:15:35+00:00",
-      "checked_through": "2026-12-20T02:00:00+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "TRUMP/USD": {
@@ -61,7 +61,7 @@
       "target_price": 0.8466120000000001,
       "trade_id": "d49f70d0",
       "opened_at": "2026-12-17T23:45:42+00:00",
-      "checked_through": "2026-12-20T02:00:00+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "AAVE/USD": {
@@ -73,7 +73,7 @@
       "target_price": 102.17880000000001,
       "trade_id": "201a4b88",
       "opened_at": "2026-12-19T17:45:52+00:00",
-      "checked_through": "2026-12-20T02:00:00+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
       "strategy": "mean_reversion"
     },
     "FIL/USD": {
@@ -85,7 +85,31 @@
       "target_price": 0.49626000000000003,
       "trade_id": "5c8fbc1d",
       "opened_at": "2026-12-19T20:01:46+00:00",
-      "checked_through": "2026-12-20T02:00:00+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
+      "strategy": "mean_reversion"
+    },
+    "ADA/USD": {
+      "qty": 3296.0478387566777,
+      "entry_price": 0.131776,
+      "entry_notional": 434.34,
+      "entry_fee": 1.7373599999999998,
+      "stop_price": 0.1185984,
+      "target_price": 0.14231808,
+      "trade_id": "d8233fd9",
+      "opened_at": "2026-12-20T02:30:50+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
+      "strategy": "mean_reversion"
+    },
+    "WIF/USD": {
+      "qty": 3693.3673469387754,
+      "entry_price": 0.1176,
+      "entry_notional": 434.34,
+      "entry_fee": 1.7373599999999998,
+      "stop_price": 0.10584,
+      "target_price": 0.127008,
+      "trade_id": "f0ab9076",
+      "opened_at": "2026-12-20T02:30:50+00:00",
+      "checked_through": "2026-12-20T02:15:00+00:00",
       "strategy": "mean_reversion"
     }
   },
@@ -110,25 +134,25 @@
     }
   },
   "pending_orders": {
-    "ADA/USD": {
+    "BAT/USD": {
       "side": "buy",
-      "limit": 0.131776,
-      "placed_after": "2026-12-20T02:00:00+00:00",
-      "notional": 434.34,
-      "confidence": 89.72728581561657,
-      "reasoning": "price ($0.1318) is 2.24 standard deviations below its 96-bar average ($0.1341) - likely oversold, buying the dip",
-      "rolling_mean": 0.134121,
-      "zscore": -2.2432
+      "limit": 0.0663,
+      "placed_after": "2026-12-20T02:15:00+00:00",
+      "notional": 434.28,
+      "confidence": 52.26045672453701,
+      "reasoning": "price ($0.0663) is 1.31 standard deviations below its 96-bar average ($0.0678) - likely oversold, buying the dip",
+      "rolling_mean": 0.067825,
+      "zscore": -1.3065
     },
-    "WIF/USD": {
+    "PEPE/USD": {
       "side": "buy",
-      "limit": 0.1176,
-      "placed_after": "2026-12-20T02:00:00+00:00",
-      "notional": 434.34,
-      "confidence": 91.00370684362731,
-      "reasoning": "price ($0.1176) is 2.28 standard deviations below its 96-bar average ($0.1200) - likely oversold, buying the dip",
-      "rolling_mean": 0.119995,
-      "zscore": -2.2751
+      "limit": 4.056e-06,
+      "placed_after": "2026-12-20T02:15:00+00:00",
+      "notional": 434.28,
+      "confidence": 94.49852352630403,
+      "reasoning": "price ($0.0000) is 2.36 standard deviations below its 96-bar average ($0.0000) - likely oversold, buying the dip",
+      "rolling_mean": 4e-06,
+      "zscore": -2.3625
     }
   }
 }
