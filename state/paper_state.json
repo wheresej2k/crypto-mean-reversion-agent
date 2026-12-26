@@ -61,7 +61,7 @@
       "target_price": 3.5046e-06,
       "trade_id": "d4f2152c",
       "opened_at": "2026-12-20T03:30:41+00:00",
-      "checked_through": "2026-12-26T21:45:00+00:00",
+      "checked_through": "2026-12-26T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "RENDER/USD": {
@@ -109,7 +109,7 @@
       "target_price": 0.0473472,
       "trade_id": "5b364509",
       "opened_at": "2026-12-24T18:30:42+00:00",
-      "checked_through": "2026-12-26T21:45:00+00:00",
+      "checked_through": "2026-12-26T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "ONDO/USD": {
@@ -133,7 +133,7 @@
       "target_price": 4.750164,
       "trade_id": "eb242d5a",
       "opened_at": "2026-12-25T18:00:51+00:00",
-      "checked_through": "2026-12-26T21:45:00+00:00",
+      "checked_through": "2026-12-26T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "XTZ/USD": {
@@ -145,7 +145,7 @@
       "target_price": 0.209088,
       "trade_id": "34c91523",
       "opened_at": "2026-12-25T20:30:41+00:00",
-      "checked_through": "2026-12-26T21:45:00+00:00",
+      "checked_through": "2026-12-26T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "LTC/USD": {
@@ -205,7 +205,7 @@
       "target_price": 0.123876,
       "trade_id": "c113a320",
       "opened_at": "2026-12-26T04:15:39+00:00",
-      "checked_through": "2026-12-26T21:45:00+00:00",
+      "checked_through": "2026-12-26T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "TRUMP/USD": {
@@ -217,7 +217,7 @@
       "target_price": 0.8208000000000001,
       "trade_id": "cb50b4c1",
       "opened_at": "2026-12-26T04:30:45+00:00",
-      "checked_through": "2026-12-26T21:45:00+00:00",
+      "checked_through": "2026-12-26T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "XRP/USD": {
@@ -229,7 +229,7 @@
       "target_price": 0.8655228,
       "trade_id": "a2a830ad",
       "opened_at": "2026-12-26T04:30:45+00:00",
-      "checked_through": "2026-12-26T21:45:00+00:00",
+      "checked_through": "2026-12-26T22:00:00+00:00",
       "strategy": "mean_reversion"
     },
     "BCH/USD": {
